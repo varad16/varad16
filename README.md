@@ -107,17 +107,6 @@ fun_fact:       Former national-level competitive swimmer & triathlete 🏊
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varad16&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </div>
 
----
-
-## 🐍 Contribution snake
-
-<div align="center">
-
-![snake gif](https://raw.githubusercontent.com/varad16/varad16/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
 
 ## ⏱️ Weekly coding breakdown
 
